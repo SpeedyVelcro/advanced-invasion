@@ -4,6 +4,7 @@
 
 [node name="CameraPlayer" type="Camera2D" unique_id=686600043]
 zoom = Vector2(0.5, 0.5)
+process_callback = 0
 position_smoothing_enabled = true
 drag_vertical_enabled = true
 script = ExtResource("1")

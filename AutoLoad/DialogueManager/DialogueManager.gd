@@ -202,7 +202,9 @@ func hide_dialogue():
 	# Not sure that this function is even necessary but leaving it in for now just in case
 	$AnimationPlayer.play("hide")
 
-func cancel_dialogue(instant = false, clear_queue = true):
+## [param _clear_queue] is kept for legacy compatibility, but doesn't actually
+## do anything (I'm not sure what it was ever actually supposed to do).
+func cancel_dialogue(instant = false, _clear_queue = true):
 	dialogue_queue = []
 	change_state(STATE_IDLE)
 	if instant and $AnimationPlayer.is_playing():

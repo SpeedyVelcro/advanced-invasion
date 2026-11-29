@@ -37,7 +37,15 @@ enum {
 }
 var state = STATE_PROMPT
 
+## Legacy signal
+##
+## @deprecated: No longer emitted.
+@warning_ignore("unused_signal")
 signal new_game
+## Legacy signal
+##
+## @deprecated: No longer emitted.
+@warning_ignore("unused_signal")
 signal load_game
 
 func _ready():

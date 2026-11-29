@@ -85,10 +85,10 @@ func safe_set(property : String, dictionary : Dictionary, key : String, type : i
 	else:
 		print("Failed to safely set " + property + " as " + key + " is missing from dictionary")
 
-func change_difficulty(id : int, override_lowest = false):
+func change_difficulty(id: Difficulty, override_lowest = false):
 	if id < 0 or id > 1:
 		print("Tried changing to invalid difficulty " + str(id) + ". Changing to default of 0 instead.")
-		change_difficulty(0, override_lowest)
+		change_difficulty(Difficulty.STANDARD, override_lowest)
 		return
 	difficulty_id = id
 	if (difficulty_id < lowest_difficulty_id or override_lowest):

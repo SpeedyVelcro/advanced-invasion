@@ -54,4 +54,3 @@ func set_lives_enabled(value : bool):
 	lives_enabled = value
 	lives.set_visible(value)
 	teal_lives.set_visible(value)
-	print("lives enabled is " + str(value))

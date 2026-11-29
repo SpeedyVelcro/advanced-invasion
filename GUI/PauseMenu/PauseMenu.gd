@@ -46,14 +46,12 @@ func toggle_pause():
 		pause()
 
 func pause():
-	print("Game paused")
 	get_tree().set_pause(true)
 	gui.set_visible(true)
 	color_rect.set_visible(true)
 	UIFocusService.enter_focusable_ui(resume_button)
 
 func unpause():
-	print("Game unpaused")
 	get_tree().set_pause(false)
 	gui.set_visible(false)
 	color_rect.set_visible(false)

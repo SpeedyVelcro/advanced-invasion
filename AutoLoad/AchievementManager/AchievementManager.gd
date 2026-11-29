@@ -10,7 +10,8 @@ extends Node
 
 ## Old signal
 ##
-## @deprecated: No longer emitted as this class is no longer used for achievement syncing. See SV Jukebox.
+## @deprecated: No longer emitted as this class is no longer used for achievement syncing. See SV Achievements.
+@warning_ignore("unused_signal")
 signal achievement_synced(achievement_id)
 
 func load_save_string(value):
@@ -66,7 +67,7 @@ func unlock(achievement_id : String):
 ## Old method to add progress to an achievement
 ##
 ## @deprecated: Method now does nothing. Use SV Achievements instead.
-func add_progress(achievement_id : String, value : float):
+func add_progress(_achievement_id : String, _value : float):
 	pass # Do nothing. None of the old achievements supported progress anyway.
 
 ## Old method to sync an achievement.
@@ -111,13 +112,13 @@ func get_achievement_icon(achievement_id : String)->Resource:
 ## Old achievement target enabled getter
 ##
 ## @deprecated: Now always returns false as this was never used anyway. Use SV Achievements instead.
-func is_achievement_target_enabled(achievement_id : String)->bool:
+func is_achievement_target_enabled(_achievement_id : String)->bool:
 	return false
 
 ## Old achievement target getter
 ##
 ## @deprecated: Now always returns 0.0 as this was never used anyway. Use SV Achievements instead.
-func get_achievement_target(achievement_id : String)->float:
+func get_achievement_target(_achievement_id : String)->float:
 	return 0.0
 
 ## Old achievement unlock status checker
@@ -143,13 +144,13 @@ func set_achievement_unlocked(achievement_id : String, value : bool):
 ## Old achievement progress getter
 ##
 ## @deprecated: Now always returns 0.0 as this was never used anyway. Use SV Achievements instead.
-func get_achievement_progress(achievement_id : String)-> float:
+func get_achievement_progress(_achievement_id : String)-> float:
 	return 0.0
 
 ## Old achievement progress setter
 ##
 ## @deprecated: Now does nothing as this was never used anyway. Use SV Achievements instead.
-func set_achievement_progress(achievement_id : String, value : float):
+func set_achievement_progress(_achievement_id : String, _value : float):
 	pass
 
 ## Old method to check if an achievement is secret
@@ -162,7 +163,7 @@ func is_achievement_secret(achievement_id : String)->bool:
 ## Old method
 ##
 ## @deprecated: No idea what this method does, but it was never used because it was to do with progress. Now does just returns 0.
-func get_achievement_target_dp(achievement_id : String)->int:
+func get_achievement_target_dp(_achievement_id : String)->int:
 	return 0
 
 ## Old achievement list getter

@@ -55,7 +55,7 @@ func _ready():
 			set_direction(Vector2.RIGHT)
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta):
+func _process(_delta: float):
 	if $AnimatedSprite2D.get_animation() == "death":
 		pass
 	else:
@@ -151,7 +151,7 @@ func _on_AnimatedSprite_animation_finished():
 	if $AnimatedSprite2D.get_animation() == "death":
 		queue_free()
 
-func _on_Hitbox_attacked(damage, from_direction):
+func _on_Hitbox_attacked(_damage, from_direction):
 	# Hitbox may block it but we check just in case player got exactly the right
 	# angle
 	var success = false

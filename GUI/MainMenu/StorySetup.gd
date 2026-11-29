@@ -63,9 +63,9 @@ func _on_PlayButton_pressed():
 		# Set up StoryStatus
 		StoryStatus.reset()
 		if standard_button.is_pressed():
-			StoryStatus.change_difficulty(0, true)
+			StoryStatus.change_difficulty(StoryStatus.Difficulty.STANDARD, true)
 		else:
-			StoryStatus.change_difficulty(1, true)
+			StoryStatus.change_difficulty(StoryStatus.Difficulty.HARDCORE, true)
 		# Get ready to start the game
 		GlobalMusic.stop(2.0)
 		locked = true

@@ -22,9 +22,9 @@ func fade(scene : String, out_time_sec : float = 0.5, in_time_sec : float = 0.5)
 		$AnimationPlayer.play("fade_out")
 		$AnimationPlayer.set_speed_scale(1 / out_time_sec)
 	else:
-		_fade_in(next_scene, next_in_time_sec)
+		_fade_in(next_in_time_sec)
 
-func _fade_in(scene : String, time_sec : float = 0.5):
+func _fade_in(time_sec : float = 0.5):
 	(func () -> void:
 		get_tree().change_scene_to_file(next_scene)
 	).call_deferred()
@@ -40,4 +40,4 @@ func _fade_in(scene : String, time_sec : float = 0.5):
 func _on_AnimationPlayer_animation_finished(anim_name):
 	match anim_name:
 		"fade_out":
-			_fade_in(next_scene, next_in_time_sec)
+			_fade_in(next_in_time_sec)

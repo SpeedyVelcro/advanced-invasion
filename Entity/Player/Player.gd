@@ -65,7 +65,7 @@ func _ready():
 			facing = Vector2.RIGHT
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta):
+func _process(_delta: float):
 	# Choose facing
 	# TODO: this should check facing variable and facing variable should be set
 			# by states
@@ -192,7 +192,8 @@ func _on_HarmBlockAreaSide_body_entered(body):
 		kb.x *= -1
 		hit(kb, 1)
 
-func attack_bounce(success = true, fail_damage = 1):
+## [param _fail_damage] is a legacy parameter which is no longer used.
+func attack_bounce(success = true, _fail_damage = 1):
 	# Executes the player's post-jump-attack bounce
 	# First move up 1 pixel to avoid re-triggering bounce
 	position.y -= 1

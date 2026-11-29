@@ -9,9 +9,11 @@ func _ready():
 	$AnimationPlayer/CanvasLayer/ColorRect.set_visible(false)
 
 func instant(scene: String):
-	get_tree().change_scene_to_file(scene)
-	get_tree().set_pause(false)
-	DialogueManager.cancel_dialogue(true)
+	(func () -> void:
+		get_tree().change_scene_to_file(scene)
+		get_tree().set_pause(false)
+		DialogueManager.cancel_dialogue(true)
+	).call_deferred()
 
 func fade(scene : String, out_time_sec : float = 0.5, in_time_sec : float = 0.5):
 	next_scene = scene
@@ -23,7 +25,10 @@ func fade(scene : String, out_time_sec : float = 0.5, in_time_sec : float = 0.5)
 		_fade_in(next_scene, next_in_time_sec)
 
 func _fade_in(scene : String, time_sec : float = 0.5):
-	get_tree().change_scene_to_file.bind().call_deferred(next_scene)
+	(func () -> void:
+		get_tree().change_scene_to_file(next_scene)
+	).call_deferred()
+	
 	DialogueManager.cancel_dialogue(true)
 	$AnimationPlayer.play("fade_in")
 	if time_sec > 0:

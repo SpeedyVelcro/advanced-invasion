@@ -6,7 +6,7 @@
 - Removed several debug print messages to reduce console spam.
 
 ### Technicals
-- Updated SV Options Menu to v0.3.0
+- Updated SV Options Menu to v0.4.0
 - Updated SV About Menu to v1.1.0
 - Updated SV Jukebox to v0.2.0
 

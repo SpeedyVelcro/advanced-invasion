@@ -1,12 +1,19 @@
 [gd_scene format=3 uid="uid://bxv641h4ur7l3"]
 
+[ext_resource type="Script" uid="uid://1upsq2pko5cw" path="res://AutoLoad/AchievementOverlayAutoload/achievement_overlay_autoload.gd" id="1_265bv"]
 [ext_resource type="Script" uid="uid://q556kuuqjbtq" path="res://addons/sv_options_menu/ui/ui_scaling_sub_viewport/ui_scaling_sub_viewport.gd" id="1_bta3j"]
 [ext_resource type="PackedScene" uid="uid://cnf4r72kds3xj" path="res://addons/sv_achievements/ui/achievement_overlay/achievement_overlay.tscn" id="2_8j2ch"]
 [ext_resource type="StyleBox" uid="uid://cevtkws71fgla" path="res://GUI/Themes/AchievementBorder.tres" id="3_1om8n"]
 [ext_resource type="Theme" uid="uid://ej1yktjemtfj" path="res://GUI/Themes/AchievementPopupTheme.tres" id="3_8j2ch"]
 [ext_resource type="Texture2D" uid="uid://bm67xaaa31nyu" path="res://Art/Achievement/Secret.png" id="4_265bv"]
+[ext_resource type="Script" uid="uid://cofd6ulk2f0gd" path="res://addons/sv_options_menu/helper/option_accessor.gd" id="7_or5j6"]
 
-[node name="AchievementOverlayAutoload" type="Node" unique_id=372713734]
+[node name="AchievementOverlayAutoload" type="Node" unique_id=372713734 node_paths=PackedStringArray("achievement_overlay", "show_popup_option_accessor", "popup_corner_option_accessor")]
+process_mode = 3
+script = ExtResource("1_265bv")
+achievement_overlay = NodePath("CanvasLayer/SubViewportContainer/UIScalingSubViewport/AchievementOverlay")
+show_popup_option_accessor = NodePath("ShowPopupOptionAccessor")
+popup_corner_option_accessor = NodePath("PopupCornerOptionAccessor")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=422542742]
 layer = 1000
@@ -32,3 +39,16 @@ metadata/_custom_type_script = "uid://q556kuuqjbtq"
 theme = ExtResource("3_8j2ch")
 icon_border_stylebox_override = ExtResource("3_1om8n")
 default_achievement_icon = ExtResource("4_265bv")
+
+[node name="ShowPopupOptionAccessor" type="Node" parent="." unique_id=595538064]
+script = ExtResource("7_or5j6")
+option_path = "ui/achievements/show_popup"
+metadata/_custom_type_script = "uid://cofd6ulk2f0gd"
+
+[node name="PopupCornerOptionAccessor" type="Node" parent="." unique_id=182940340]
+script = ExtResource("7_or5j6")
+option_path = "ui/achievements/popup_corner"
+metadata/_custom_type_script = "uid://cofd6ulk2f0gd"
+
+[connection signal="option_modified" from="ShowPopupOptionAccessor" to="." method="_on_show_popup_option_accessor_option_modified"]
+[connection signal="option_modified" from="PopupCornerOptionAccessor" to="." method="_on_popup_corner_option_accessor_option_modified"]

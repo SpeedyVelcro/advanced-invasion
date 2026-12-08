@@ -36,7 +36,7 @@ func show():
 	if $CenterContainer/Panel/VBoxContainer/TabContainer/General/ScrollContainer/MarginContainer/VBoxContainer/IntegrationSettings.is_integration_available():
 		UIFocusService.enter_focusable_ui($CenterContainer/Panel/VBoxContainer/TabContainer/General/ScrollContainer/MarginContainer/VBoxContainer/IntegrationSettings/Available/ChangeButton)
 	else:
-		UIFocusService.enter_focusable_ui($CenterContainer/Panel/VBoxContainer/TabContainer/General/ScrollContainer/MarginContainer/VBoxContainer/HBoxContainer/UIScalingSettingsUI/HSlider)
+		UIFocusService.enter_focusable_ui($CenterContainer/Panel/VBoxContainer/TabContainer.get_tab_bar())
 
 
 @warning_ignore("native_method_override") # TODO: rename

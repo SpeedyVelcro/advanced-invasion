@@ -22,6 +22,8 @@ func _ready():
 	display_text_file(CREDITS_FILE)
 	music_start_timer.start(2.0)
 	start_timer.start(2.0)
+	SVJukebox.unlock("download")
+	SVJukebox.save_unlocks()
 
 func _process(delta):
 	if credits_rolling:

@@ -29,18 +29,25 @@ func _on_tree_node_added(node : Node):
 
 func _on_boss_giant_death():
 	AchievementManager.unlock("defeat_giant")
+	AchievementService.save_progress()
 
 func _on_boss_square_death():
 	AchievementManager.unlock("defeat_square")
+	AchievementService.save_progress()
 
 func _on_boss_wizard_death():
 	AchievementManager.unlock("defeat_wizard")
+	AchievementService.save_progress()
 
 func _on_GameStatus_story_complete():
 	AchievementManager.unlock("complete_casual")
+	# Spams saving since this can be unlocked at the same time as complete_normal
+	# but it's a good enough fix for now.
+	AchievementService.save_progress()
 
 func _on_GameStatus_story_normal_complete():
 	AchievementManager.unlock("complete_normal")
+	AchievementService.save_progress()
 
 #func _on_creep_death():
 #	AchievementManager.add_progress("kill_10", 1)

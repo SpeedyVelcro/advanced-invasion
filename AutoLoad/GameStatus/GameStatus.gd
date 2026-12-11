@@ -89,6 +89,7 @@ func set_story_completion(value : bool):
 	story_completion = value
 	if value:
 		emit_signal("story_complete")
+		SVJukebox.save_unlocks()
 
 func is_story_complete():
 	return story_completion

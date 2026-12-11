@@ -10,7 +10,7 @@ it on [Newgrounds](https://www.newgrounds.com/portal/view/project/1626557),
 **NOTE** This is for building the game from source code. If you just want to
 play it, I recommend downloading/playing it on Newgrounds, Game Jolt or itch.
 
-* Download Godot 4.7
+* Download Godot 4.8
 * In the project manager, import the project.godot file and open the project.
 * Project > Export
 * Select the preset for your platform and click "Export Project".

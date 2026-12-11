@@ -7,6 +7,7 @@
 - Fixed music not looping correctly on web (including Newgrounds). This
   was an upstream issue, fixed by updating the Godot Engine version.
 - Fixed music unlocks and achievement unlocks not being saved.
+- Fixed missing respawn markers in one of the first zone's levels.
 - Achievement popup animation is now exempt from pause.
 - Fixed several warnings and errors to reduce console spam.
 - Removed several debug print messages to reduce console spam.

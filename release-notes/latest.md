@@ -1,3 +1,7 @@
+### Audio
+- Tweaked music fadeout length before first boss (it is now slightly
+  shorter).
+
 ### UI
 - Added new boot splash screen to replace the default Godot splash.
 - Added setting for showing/hiding achievement popups

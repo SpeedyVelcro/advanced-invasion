@@ -46,7 +46,7 @@ func _on_Giant_awake():
 	player.set_input_locked(false)
 
 func _on_StopMusicArea_body_entered(_body):
-	GlobalMusic.stop(9.0)
+	GlobalMusic.stop(6.0)
 
 func _on_SpawnAreaLeft_body_entered(_body):
 	if StoryStatus.get_difficulty_id() == StoryStatus.Difficulty.STANDARD:

@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://jlcla8o7ctny"]
 
-[ext_resource type="PackedScene" path="res://Entity/Obstacle/MovingPlatform/MovingPlatformBase.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://f3mo5dj2fm8j" path="res://Entity/Obstacle/MovingPlatform/MovingPlatformBase.tscn" id="1"]
 [ext_resource type="TileSet" uid="uid://cquwb1atsxqla" path="res://Tile/City/CityWall.tres" id="2"]
 
 [sub_resource type="RectangleShape2D" id="1"]
@@ -11,7 +11,7 @@ size = Vector2(128, 64)
 
 [node name="MovingPlatform" unique_id=2041524677 instance=ExtResource("1")]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="PlayerActivationArea" index="0" unique_id=1722349415]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PlayerActivationArea" parent_id_path=PackedInt32Array(796424497) index="0" unique_id=1722349415]
 position = Vector2(0, -32)
 shape = SubResource("1")
 

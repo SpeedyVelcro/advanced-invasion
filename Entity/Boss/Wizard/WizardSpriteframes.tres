@@ -1,42 +1,59 @@
-[gd_resource type="SpriteFrames" load_steps=7 format=2]
+[gd_resource type="SpriteFrames" format=3 uid="uid://bff4435yv4yxp"]
 
-[ext_resource path="res://Art/Boss/Wizard/Wizard.png" type="Texture2D" id=1]
-[ext_resource path="res://Art/Boss/Wizard/WizardLeft.png" type="Texture2D" id=2]
-[ext_resource path="res://Art/Boss/Wizard/WizardRight.png" type="Texture2D" id=3]
-[ext_resource path="res://Art/Boss/Wizard/WizardConcentrate.png" type="Texture2D" id=4]
-[ext_resource path="res://Art/Boss/Wizard/WizardHurtRight.png" type="Texture2D" id=5]
-[ext_resource path="res://Art/Boss/Wizard/WizardHurtLeft.png" type="Texture2D" id=6]
-
+[ext_resource type="Texture2D" uid="uid://lma44kimmkdk" path="res://Art/Boss/Wizard/Wizard.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://0o1py544jy3m" path="res://Art/Boss/Wizard/WizardLeft.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://b1350uafmi25f" path="res://Art/Boss/Wizard/WizardRight.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://b5bisrh1e8tnd" path="res://Art/Boss/Wizard/WizardConcentrate.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://c2a4ohrbcwjmy" path="res://Art/Boss/Wizard/WizardHurtRight.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://bgpk185ql2oxo" path="res://Art/Boss/Wizard/WizardHurtLeft.png" id="6"]
 
 [resource]
-animations = [ {
-"frames": [ ExtResource( 2 ) ],
-"loop": true,
-"name": "left",
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4")
+}],
+"loop": 1,
+"name": &"concentrate",
 "speed": 5.0
 }, {
-"frames": [ ExtResource( 3 ) ],
-"loop": true,
-"name": "right",
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1")
+}],
+"loop": 1,
+"name": &"default",
 "speed": 5.0
 }, {
-"frames": [ ExtResource( 1 ) ],
-"loop": true,
-"name": "default",
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6")
+}],
+"loop": 1,
+"name": &"hurt_left",
 "speed": 5.0
 }, {
-"frames": [ ExtResource( 4 ) ],
-"loop": true,
-"name": "concentrate",
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5")
+}],
+"loop": 1,
+"name": &"hurt_right",
 "speed": 5.0
 }, {
-"frames": [ ExtResource( 6 ) ],
-"loop": true,
-"name": "hurt_left",
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2")
+}],
+"loop": 1,
+"name": &"left",
 "speed": 5.0
 }, {
-"frames": [ ExtResource( 5 ) ],
-"loop": true,
-"name": "hurt_right",
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3")
+}],
+"loop": 1,
+"name": &"right",
 "speed": 5.0
-} ]
+}]

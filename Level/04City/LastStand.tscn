@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://ddki6m6qi31mu"]
 
 [ext_resource type="TileSet" uid="uid://cquwb1atsxqla" path="res://Tile/City/CityWall.tres" id="1"]
-[ext_resource type="PackedScene" path="res://Level/Level.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://d3k0h1xmb50cv" path="res://Level/Level.tscn" id="2"]
 [ext_resource type="TileSet" uid="uid://c0kmi72nuxs6a" path="res://Tile/NormalTile/NormalDecor.tres" id="3"]
 [ext_resource type="PackedScene" uid="uid://cxmda4gl6qn2s" path="res://Entity/Player/Player.tscn" id="4"]
 [ext_resource type="Texture2D" uid="uid://dtdvl3xlpn2e4" path="res://Art/Tile/City/CityBackLayer1.png" id="5"]
@@ -10,7 +10,7 @@
 [ext_resource type="Texture2D" uid="uid://cbx8kdllu1j0h" path="res://Art/Tile/City/CityBackLayer2.png" id="8"]
 [ext_resource type="TileSet" uid="uid://7iqpkc7wqe1u" path="res://Tile/City/CityColumn.tres" id="9"]
 [ext_resource type="Script" uid="uid://dwwfytytsxcw1" path="res://Level/04City/LastStand.gd" id="10"]
-[ext_resource type="PackedScene" path="res://Entity/Player/PlayerBullet/PlayerBullet.tscn" id="11"]
+[ext_resource type="PackedScene" uid="uid://cnb6i3al30fva" path="res://Entity/Player/PlayerBullet/PlayerBullet.tscn" id="11"]
 [ext_resource type="Texture2D" uid="uid://cnakytvbyy4mu" path="res://Art/Character/Teal/TealLeft.png" id="12"]
 [ext_resource type="Texture2D" uid="uid://cq2fg30f7u2yk" path="res://Art/Character/Teal/TealRight.png" id="13"]
 [ext_resource type="Script" uid="uid://d3b7yt55anqpn" path="res://AutoLoad/DialogueManager/Dialogue.gd" id="14"]
@@ -773,7 +773,7 @@ cutscene_active = true
 play_music_on_start = true
 music_id = "invasion"
 
-[node name="LevelHUD" parent="." index="1"]
+[node name="LevelHUD" parent="." index="1" unique_id=1573503763]
 show_teal_lives = true
 
 [node name="LastStandHUD" parent="." index="2" unique_id=2057643716 instance=ExtResource("27")]

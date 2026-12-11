@@ -1,31 +1,60 @@
-[gd_resource type="SpriteFrames" load_steps=11 format=2]
+[gd_resource type="SpriteFrames" format=3 uid="uid://4o4bqvcnf4b8"]
 
-[ext_resource path="res://Art/Decor/Screen/BigScreen/BigScreen.png" type="Texture2D" id=1]
-[ext_resource path="res://Art/Decor/Screen/BigScreen/BigScreenNormal3.png" type="Texture2D" id=2]
-[ext_resource path="res://Art/Decor/Screen/BigScreen/BigScreenNormal2.png" type="Texture2D" id=3]
-[ext_resource path="res://Art/Decor/Screen/BigScreen/BigScreenNormal1.png" type="Texture2D" id=4]
-[ext_resource path="res://Art/Decor/Screen/BigScreen/BigScreenAlertFeed1.png" type="Texture2D" id=5]
-[ext_resource path="res://Art/Decor/Screen/BigScreen/BigScreenAlertFeed4.png" type="Texture2D" id=6]
-[ext_resource path="res://Art/Decor/Screen/BigScreen/BigScreenAlertFeed3.png" type="Texture2D" id=7]
-[ext_resource path="res://Art/Decor/Screen/BigScreen/BigScreenAlertFeed5.png" type="Texture2D" id=8]
-[ext_resource path="res://Art/Decor/Screen/BigScreen/BigScreenAlertFeed6.png" type="Texture2D" id=9]
-[ext_resource path="res://Art/Decor/Screen/BigScreen/BigScreenAlertFeed2.png" type="Texture2D" id=10]
-
+[ext_resource type="Texture2D" uid="uid://8s61qhrafuro" path="res://Art/Decor/Screen/BigScreen/BigScreen.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://64vmjeelqtod" path="res://Art/Decor/Screen/BigScreen/BigScreenNormal3.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://bnqehw28gkjfp" path="res://Art/Decor/Screen/BigScreen/BigScreenNormal2.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://cs5pvda0jlwd8" path="res://Art/Decor/Screen/BigScreen/BigScreenNormal1.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://c1hxovssig4wa" path="res://Art/Decor/Screen/BigScreen/BigScreenAlertFeed1.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://ffyhx54kegdt" path="res://Art/Decor/Screen/BigScreen/BigScreenAlertFeed4.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://b5cajnwg7j0yt" path="res://Art/Decor/Screen/BigScreen/BigScreenAlertFeed3.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://my2v3vvitbmm" path="res://Art/Decor/Screen/BigScreen/BigScreenAlertFeed5.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://cnmyvjib0mg1v" path="res://Art/Decor/Screen/BigScreen/BigScreenAlertFeed6.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://d1kyywq76rng1" path="res://Art/Decor/Screen/BigScreen/BigScreenAlertFeed2.png" id="10"]
 
 [resource]
-animations = [ {
-"frames": [ ExtResource( 1 ) ],
-"loop": true,
-"name": "default",
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9")
+}],
+"loop": 1,
+"name": &"alert-feed",
+"speed": 25.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1")
+}],
+"loop": 1,
+"name": &"default",
 "speed": 5.0
 }, {
-"frames": [ ExtResource( 4 ), ExtResource( 3 ), ExtResource( 2 ) ],
-"loop": true,
-"name": "normal",
-"speed": 1.0
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4")
 }, {
-"frames": [ ExtResource( 5 ), ExtResource( 10 ), ExtResource( 7 ), ExtResource( 6 ), ExtResource( 8 ), ExtResource( 9 ) ],
-"loop": true,
-"name": "alert-feed",
-"speed": 25.0
-} ]
+"duration": 1.0,
+"texture": ExtResource("3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2")
+}],
+"loop": 1,
+"name": &"normal",
+"speed": 1.0
+}]

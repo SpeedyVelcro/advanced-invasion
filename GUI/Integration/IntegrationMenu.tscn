@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://ce7jhvm3ntqcg"]
 
 [ext_resource type="Script" uid="uid://crjxeqxyxkcr7" path="res://GUI/Integration/IntegrationMenu.gd" id="1"]
-[ext_resource type="PackedScene" path="res://GUI/Integration/NewgroundsMenu/NewgroundsMenu.tscn" id="2"]
-[ext_resource type="PackedScene" path="res://GUI/Integration/GameJoltMenu/GameJoltMenu.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://dpmbskc8ubmig" path="res://GUI/Integration/NewgroundsMenu/NewgroundsMenu.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://rjgppe3bqk43" path="res://GUI/Integration/GameJoltMenu/GameJoltMenu.tscn" id="3"]
 
 [sub_resource type="Animation" id="1"]
 resource_name = "fade_in"
@@ -59,18 +59,18 @@ layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 mouse_filter = 2
 script = ExtResource("1")
 
 [node name="NewgroundsMenu" parent="." unique_id=1340120190 instance=ExtResource("2")]
 visible = false
 layout_mode = 1
-anchors_preset = 15
 
 [node name="GameJoltMenu" parent="." unique_id=2111367871 instance=ExtResource("3")]
 visible = false
 layout_mode = 1
-anchors_preset = 15
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=132268102]
 libraries/ = SubResource("AnimationLibrary_wuhhy")

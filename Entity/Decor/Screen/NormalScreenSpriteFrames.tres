@@ -1,40 +1,62 @@
-[gd_resource type="SpriteFrames" load_steps=9 format=2]
+[gd_resource type="SpriteFrames" format=3 uid="uid://l5bktah2r46t"]
 
-[ext_resource path="res://Art/Decor/Screen/NormalScreen/NormalScreen.png" type="Texture2D" id=1]
-[ext_resource path="res://Art/Decor/Screen/NormalScreen/NormalScreenBars1.png" type="Texture2D" id=2]
-[ext_resource path="res://Art/Decor/Screen/NormalScreen/NormalScreenBars4.png" type="Texture2D" id=3]
-[ext_resource path="res://Art/Decor/Screen/NormalScreen/NormalScreenText.png" type="Texture2D" id=4]
-[ext_resource path="res://Art/Decor/Screen/NormalScreen/NormalScreenAlertWarning.png" type="Texture2D" id=5]
-[ext_resource path="res://Art/Decor/Screen/NormalScreen/NormalScreenAlertText.png" type="Texture2D" id=6]
-[ext_resource path="res://Art/Decor/Screen/NormalScreen/NormalScreenBars3.png" type="Texture2D" id=7]
-[ext_resource path="res://Art/Decor/Screen/NormalScreen/NormalScreenBars2.png" type="Texture2D" id=8]
-
-
+[ext_resource type="Texture2D" uid="uid://ds50h1a8f7ku7" path="res://Art/Decor/Screen/NormalScreen/NormalScreen.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://urdbeut1qgt3" path="res://Art/Decor/Screen/NormalScreen/NormalScreenBars1.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://xoy32coa2i7k" path="res://Art/Decor/Screen/NormalScreen/NormalScreenBars4.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://csoifa0jeage5" path="res://Art/Decor/Screen/NormalScreen/NormalScreenText.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://6khmet1gcdbm" path="res://Art/Decor/Screen/NormalScreen/NormalScreenAlertWarning.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://ccrpj58bgl240" path="res://Art/Decor/Screen/NormalScreen/NormalScreenAlertText.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://cuv0qg73ygou6" path="res://Art/Decor/Screen/NormalScreen/NormalScreenBars3.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://dalbfvvhy5m4a" path="res://Art/Decor/Screen/NormalScreen/NormalScreenBars2.png" id="8"]
 
 [resource]
-animations = [ {
-"frames": [ ExtResource( 4 ) ],
-"loop": true,
-"name": "text",
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6")
+}],
+"loop": 1,
+"name": &"alert_text",
 "speed": 5.0
 }, {
-"frames": [ ExtResource( 1 ) ],
-"loop": true,
-"name": "default",
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5")
+}],
+"loop": 1,
+"name": &"alert_warning",
 "speed": 5.0
 }, {
-"frames": [ ExtResource( 2 ), ExtResource( 8 ), ExtResource( 7 ), ExtResource( 3 ) ],
-"loop": true,
-"name": "bars",
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3")
+}],
+"loop": 1,
+"name": &"bars",
 "speed": 2.0
 }, {
-"frames": [ ExtResource( 6 ) ],
-"loop": true,
-"name": "alert_text",
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1")
+}],
+"loop": 1,
+"name": &"default",
 "speed": 5.0
 }, {
-"frames": [ ExtResource( 5 ) ],
-"loop": true,
-"name": "alert_warning",
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4")
+}],
+"loop": 1,
+"name": &"text",
 "speed": 5.0
-} ]
+}]

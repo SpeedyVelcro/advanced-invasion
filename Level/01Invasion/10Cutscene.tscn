@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://3hsf52oto33y"]
 
 [ext_resource type="Script" uid="uid://gl2wce00mvce" path="res://Level/01Invasion/10CutsceneChaperone.gd" id="1"]
-[ext_resource type="PackedScene" path="res://Level/Level.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://d3k0h1xmb50cv" path="res://Level/Level.tscn" id="2"]
 [ext_resource type="TileSet" uid="uid://c0kmi72nuxs6a" path="res://Tile/NormalTile/NormalDecor.tres" id="3"]
 [ext_resource type="Texture2D" uid="uid://cj06hvmcenxas" path="res://Art/Player/PlayerRight.png" id="4"]
 [ext_resource type="Texture2D" uid="uid://d4lmvdl66058a" path="res://Art/Effect/FallLine.png" id="5"]

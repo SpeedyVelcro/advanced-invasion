@@ -3,7 +3,7 @@
 [ext_resource type="SpriteFrames" path="res://Entity/Boss/Wizard/WizardSpriteframes.tres" id="1"]
 [ext_resource type="Script" uid="uid://bn844ern5bqjm" path="res://Entity/Boss/Wizard/WizardFight/WizardFight.gd" id="2"]
 [ext_resource type="PackedScene" uid="uid://dit6y3jrufqyf" path="res://Entity/Boss/Wizard/WizardBeam.tscn" id="3"]
-[ext_resource type="PackedScene" path="res://Entity/Decor/Breach/Portal/Portal.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://bg0kqdc813uv4" path="res://Entity/Decor/Breach/Portal/Portal.tscn" id="4"]
 [ext_resource type="AudioStream" uid="uid://cevj4464dm83" path="res://Sound/Movement/LightWoosh.wav" id="5"]
 
 [sub_resource type="Animation" id="1"]

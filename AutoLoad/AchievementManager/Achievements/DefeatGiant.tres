@@ -1,14 +1,10 @@
-[gd_resource type="Resource" format=2]
+[gd_resource type="Resource" script_class="OldAchievement" format=3 uid="uid://dfxo8u2yqhsh7"]
 
 [ext_resource type="Script" uid="uid://cx7h5lic5hcbk" path="res://AutoLoad/AchievementManager/OldAchievement.gd" id="1"]
 
 [resource]
-script = ExtResource( 1 )
+script = ExtResource("1")
 icon_path = "res://Art/Achievement/Creep.png"
 id = "defeat_giant"
 title = "Giant Defeated"
 description = "Defeat a giant virus."
-target_enabled = false
-target = 0.0
-secret = false
-target_decimal_places = 0

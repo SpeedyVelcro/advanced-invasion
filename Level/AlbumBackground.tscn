@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://burpnsjfhjxxr"]
 
-[ext_resource type="PackedScene" path="res://Entity/Utility/scrollBackground/ScrollBackground.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://bmng4bgvco006" path="res://Entity/Utility/scrollBackground/ScrollBackground.tscn" id="1"]
 [ext_resource type="Texture2D" uid="uid://ccy58r6pp01gc" path="res://Art/Tile/Normal/AlbumBack.png" id="2"]
-[ext_resource type="PackedScene" path="res://GUI/PauseMenu/PauseMenu.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://c8leqe6da3kq4" path="res://GUI/PauseMenu/PauseMenu.tscn" id="3"]
 
 [node name="AlbumBackground" type="Node2D" unique_id=533998365]
 

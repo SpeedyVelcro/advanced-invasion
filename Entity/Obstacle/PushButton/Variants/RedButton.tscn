@@ -1,15 +1,9 @@
-[gd_scene load_steps=4 format=2]
+[gd_scene format=3 uid="uid://lqmripnjg834"]
 
-[ext_resource path="res://Entity/Obstacle/PushButton/PushButton.tscn" type="PackedScene" id=1]
-[ext_resource path="res://Art/Obstacle/PushButton/ButtonRedDepressed.png" type="Texture2D" id=2]
-[ext_resource path="res://Art/Obstacle/PushButton/ButtonRed.png" type="Texture2D" id=3]
+[ext_resource type="PackedScene" uid="uid://c3o58cot5ep8u" path="res://Entity/Obstacle/PushButton/PushButton.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://5s4vh7m54tb3" path="res://Art/Obstacle/PushButton/ButtonRedDepressed.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://dx1011a4qxw1k" path="res://Art/Obstacle/PushButton/ButtonRed.png" id="3"]
 
-
-[node name="RedButton" groups=[
-"push_button_red",
-] instance=ExtResource( 1 )]
-normal_texture = ExtResource( 3 )
-depressed_texture = ExtResource( 2 )
-
-[node name="Sprite2D" parent="." index="0"]
-texture = ExtResource( 3 )
+[node name="RedButton" unique_id=1920352119 groups=["push_button_red"] instance=ExtResource("1")]
+normal_texture = ExtResource("3")
+depressed_texture = ExtResource("2")

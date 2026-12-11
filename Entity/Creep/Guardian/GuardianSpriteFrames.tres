@@ -1,25 +1,32 @@
-[gd_resource type="SpriteFrames" load_steps=4 format=2]
+[gd_resource type="SpriteFrames" format=3 uid="uid://cm1rel5ru45vh"]
 
-[ext_resource path="res://Art/Creep/Guardian/GuardianLeft.png" type="Texture2D" id=1]
-[ext_resource path="res://Art/Creep/Guardian/GuardianFront.png" type="Texture2D" id=2]
-[ext_resource path="res://Art/Creep/Guardian/GuardianRight.png" type="Texture2D" id=3]
-
-
+[ext_resource type="Texture2D" uid="uid://bvowqi1mleedw" path="res://Art/Creep/Guardian/GuardianLeft.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://dthiflrd2t0ok" path="res://Art/Creep/Guardian/GuardianFront.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://b1khn0b0mt250" path="res://Art/Creep/Guardian/GuardianRight.png" id="3"]
 
 [resource]
-animations = [ {
-"frames": [ ExtResource( 1 ) ],
-"loop": true,
-"name": "left",
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2")
+}],
+"loop": 1,
+"name": &"default",
 "speed": 5.0
 }, {
-"frames": [ ExtResource( 3 ) ],
-"loop": true,
-"name": "right",
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1")
+}],
+"loop": 1,
+"name": &"left",
 "speed": 5.0
 }, {
-"frames": [ ExtResource( 2 ) ],
-"loop": true,
-"name": "default",
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3")
+}],
+"loop": 1,
+"name": &"right",
 "speed": 5.0
-} ]
+}]

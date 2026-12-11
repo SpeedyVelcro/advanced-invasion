@@ -1,13 +1,11 @@
-[gd_scene load_steps=3 format=2]
+[gd_scene format=3 uid="uid://bmng4bgvco006"]
 
-[ext_resource path="res://Art/Tile/Normal/BlueBack.png" type="Texture2D" id=1]
-[ext_resource path="res://Entity/Utility/scrollBackground/ScrollBackground.gd" type="Script" id=2]
+[ext_resource type="Texture2D" uid="uid://cankowfug1ftl" path="res://Art/Tile/Normal/BlueBack.png" id="1"]
+[ext_resource type="Script" uid="uid://b0h6dawpusvvk" path="res://Entity/Utility/scrollBackground/ScrollBackground.gd" id="2"]
 
-
-
-[node name="ScrollBackground" type="Sprite2D"]
+[node name="ScrollBackground" type="Sprite2D" unique_id=1897310015]
 z_index = -2048
-texture = ExtResource( 1 )
+texture = ExtResource("1")
 region_enabled = true
-region_rect = Rect2( 0, 0, 1920, 1080 )
-script = ExtResource( 2 )
+region_rect = Rect2(0, 0, 1920, 1080)
+script = ExtResource("2")

@@ -1,6 +1,6 @@
-[gd_scene format=2]
+[gd_scene format=3 uid="uid://lpiyiorau16b"]
 
-[node name="AchievementSeperator" type="HSeparator"]
+[node name="AchievementSeperator" type="HSeparator" unique_id=1274128431]
 offset_top = 124.0
 offset_right = 468.0
 offset_bottom = 128.0

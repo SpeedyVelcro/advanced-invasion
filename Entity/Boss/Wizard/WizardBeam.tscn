@@ -403,24 +403,20 @@ region_enabled = true
 region_rect = Rect2(0, 0, 1, 32)
 
 [node name="FadeNode" type="Node2D" parent="." unique_id=972501989]
-visible = false
 modulate = Color(1, 1, 1, 0)
 
 [node name="Sprite2D" type="Sprite2D" parent="FadeNode" unique_id=550409303]
-visible = false
 position = Vector2(0, 16)
 texture = ExtResource("1")
 region_enabled = true
 region_rect = Rect2(0, 0, 4, 32)
 
 [node name="EndPolygon" type="Polygon2D" parent="FadeNode" unique_id=270658951]
-visible = false
 position = Vector2(0, 32)
 color = Color(0, 0.862745, 0.0901961, 1)
 polygon = PackedVector2Array(-2, 0, 2, 0, 2, -1, -2, -1)
 
 [node name="EndParticles" type="CPUParticles2D" parent="." unique_id=1895782654]
-visible = false
 position = Vector2(0, 32)
 amount = 60
 lifetime = 0.5

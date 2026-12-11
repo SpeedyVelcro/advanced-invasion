@@ -1,9 +1,10 @@
-[gd_scene load_steps=2 format=2]
+[gd_scene format=3 uid="uid://brsmfe7avxnht"]
 
-[ext_resource path="res://Game/LevelEnd/LevelEnd.gd" type="Script" id=1]
+[ext_resource type="Script" uid="uid://qjd4tkubyios" path="res://Game/LevelEnd/LevelEnd.gd" id="1"]
 
-[node name="LevelEnd" type="Area2D"]
+[node name="LevelEnd" type="Area2D" unique_id=275107620]
 collision_layer = 524288
 collision_mask = 2
-script = ExtResource( 1 )
+script = ExtResource("1")
+
 [connection signal="body_entered" from="." to="." method="_on_LevelEnd_body_entered"]

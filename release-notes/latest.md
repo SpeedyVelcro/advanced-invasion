@@ -4,11 +4,14 @@
 - Added setting that controls the corner achievement popups show in.
 
 ### Fixes
+- Fixed music not looping correctly on web (including Newgrounds). This
+  was an upstream issue, fixed by updating the Godot Engine version.
 - Achievement popup animation is now exempt from pause.
 - Fixed several warnings and errors to reduce console spam.
 - Removed several debug print messages to reduce console spam.
 
 ### Technicals
+- Update Godot Engine to 4.8
 - Updated SV Options Menu to v0.5.0
 - Updated SV About Menu to v1.1.0
 - Updated SV Jukebox to v0.2.0

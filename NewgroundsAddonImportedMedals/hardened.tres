@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="MedalResource" format=3 uid="uid://ce6okulv5a4jb"]
 
-[ext_resource type="Script" uid="uid://d1n8h8ulcgxda" path="res://addons/newgrounds/data/medal_resource.gd" id="1_dxp3s"]
+[ext_resource type="Script" uid="uid://dmv5h7uw73ypf" path="res://addons/newgrounds/data/medal_resource.gd" id="1_dxp3s"]
 
 [resource]
 script = ExtResource("1_dxp3s")

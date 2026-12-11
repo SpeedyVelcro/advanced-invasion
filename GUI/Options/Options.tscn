@@ -327,8 +327,6 @@ size_flags_vertical = 3
 [node name="IntegrationMenu" parent="." unique_id=1255975001 instance=ExtResource("7")]
 visible = false
 layout_mode = 1
-grow_horizontal = 2
-grow_vertical = 2
 
 [connection signal="activated" from="CenterContainer/Panel/VBoxContainer/TabContainer/General/ScrollContainer/MarginContainer/VBoxContainer/IntegrationSettings" to="." method="_on_IntegrationSettings_activated"]
 [connection signal="pressed" from="CenterContainer/Panel/VBoxContainer/HBoxContainer/BackButton" to="." method="_on_BackButton_pressed"]

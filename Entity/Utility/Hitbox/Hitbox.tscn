@@ -1,9 +1,10 @@
-[gd_scene load_steps=2 format=2]
+[gd_scene format=3 uid="uid://d6tnnm5b1ajp"]
 
-[ext_resource path="res://Entity/Utility/Hitbox/Hitbox.gd" type="Script" id=1]
+[ext_resource type="Script" uid="uid://ejwtiybt4pei" path="res://Entity/Utility/Hitbox/Hitbox.gd" id="1"]
 
-[node name="Hitbox" type="Area2D"]
+[node name="Hitbox" type="Area2D" unique_id=1794837835]
 collision_layer = 8
 collision_mask = 16
-script = ExtResource( 1 )
+script = ExtResource("1")
+
 [connection signal="body_entered" from="." to="." method="_on_Hitbox_body_entered"]

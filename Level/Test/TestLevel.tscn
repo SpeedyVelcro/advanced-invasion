@@ -1,15 +1,15 @@
 [gd_scene format=3 uid="uid://cli2uolb0ha83"]
 
-[ext_resource type="PackedScene" path="res://Level/Level.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://d3k0h1xmb50cv" path="res://Level/Level.tscn" id="1"]
 [ext_resource type="TileSet" uid="uid://bnjapbrd2happ" path="res://Tile/NormalTile/NormalWall.tres" id="2"]
-[ext_resource type="PackedScene" path="res://Entity/Utility/scrollBackground/ScrollBackground.tscn" id="3"]
-[ext_resource type="PackedScene" path="res://Entity/Obstacle/HeatBlock/HeatBlock.tscn" id="4"]
-[ext_resource type="PackedScene" path="res://Entity/Creep/VirusPawn/VirusPawnShield.tscn" id="5"]
-[ext_resource type="PackedScene" path="res://Entity/Creep/VirusPawn/VirusPawnUmbrella.tscn" id="6"]
-[ext_resource type="PackedScene" path="res://Entity/Creep/VirusPawn/VirusPawn.tscn" id="7"]
+[ext_resource type="PackedScene" uid="uid://bmng4bgvco006" path="res://Entity/Utility/scrollBackground/ScrollBackground.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://bh50kxbi5soqe" path="res://Entity/Obstacle/HeatBlock/HeatBlock.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://q5rie45ghixd" path="res://Entity/Creep/VirusPawn/VirusPawnShield.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://b7hpbuv70q7k6" path="res://Entity/Creep/VirusPawn/VirusPawnUmbrella.tscn" id="6"]
+[ext_resource type="PackedScene" uid="uid://bxuuxahiuhp1t" path="res://Entity/Creep/VirusPawn/VirusPawn.tscn" id="7"]
 [ext_resource type="Script" uid="uid://d3b7yt55anqpn" path="res://AutoLoad/DialogueManager/Dialogue.gd" id="8"]
-[ext_resource type="PackedScene" path="res://Entity/Player/Player.tscn" id="9"]
-[ext_resource type="PackedScene" path="res://Entity/Obstacle/Barrier/Barrier.tscn" id="10"]
+[ext_resource type="PackedScene" uid="uid://cxmda4gl6qn2s" path="res://Entity/Player/Player.tscn" id="9"]
+[ext_resource type="PackedScene" uid="uid://clkxgpkaiosv7" path="res://Entity/Obstacle/Barrier/Barrier.tscn" id="10"]
 
 [sub_resource type="GDScript" id="1"]
 script/source = "# TestDialogueScene

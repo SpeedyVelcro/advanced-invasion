@@ -7,6 +7,7 @@
 
 ### UI
 - Added new boot splash screen to replace the default Godot splash.
+- Added custom styling for dropdown radio buttons
 - Added setting for showing/hiding achievement popups
 - Added setting that controls the corner achievement popups show in.
 

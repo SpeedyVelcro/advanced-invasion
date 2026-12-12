@@ -21,7 +21,7 @@ SpeedyVelcro
 [b]Sound Design[/b]
 SpeedyVelcro
 
-Advanced Invasion incorporates royalty-free sound made by the following users:
+Advanced Invasion incorporates royalty-free sounds made by the following users:
 
 Hörspielwerkstatt (www.hörspiel-werkstatt.de)
 Richard Frohlich (freesound.org/people/FreqMan)
@@ -43,6 +43,9 @@ michorvath (freesound.org/people/michorvath)
 Skylar1146 (freesound.org/people/Skylar1146)
 roachpowder (freesound.org/people/roachpowder)
 mendihola (freesound.org/people/mendihola)
+Department64 (department64.com)
+brnck (freesound.org/people/brnck)
+LloydEvans09 (freesound.org/people/LloydEvans09)
 
 Full license details are displayed in the "About" menu, accessible from the main menu.
 

@@ -10,6 +10,7 @@
 - Added custom styling for dropdown radio buttons
 - Added setting for showing/hiding achievement popups
 - Added setting that controls the corner achievement popups show in.
+- Improved default UI scale selection on certain resolutions.
 
 ### Fixes
 - Fixed music not looping correctly on web (including Newgrounds). This

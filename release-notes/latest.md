@@ -11,6 +11,7 @@
 - Added setting for showing/hiding achievement popups
 - Added setting that controls the corner achievement popups show in.
 - Improved default UI scale selection on certain resolutions.
+- Increased size of mute buttons in the sound options menu.
 
 ### Fixes
 - Fixed music not looping correctly on web (including Newgrounds). This

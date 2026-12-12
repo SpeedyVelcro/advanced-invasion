@@ -266,6 +266,7 @@ layout_mode = 2
 
 [node name="VolumeSettingsUI" parent="CenterContainer/Panel/VBoxContainer/TabContainer/Sound/ScrollContainer/MarginContainer/VBoxContainer" unique_id=1616413023 instance=ExtResource("8_0wyyh")]
 layout_mode = 2
+mute_button_custom_minimum_size = Vector2(32, 32)
 
 [node name="Controls" type="Control" parent="CenterContainer/Panel/VBoxContainer/TabContainer" unique_id=1203344544]
 visible = false

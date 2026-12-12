@@ -30,6 +30,7 @@ Sound/Machine
 Sound/Movement
 Sound/VoiceSynth
 Sound/Weapon
+Sound/UI
 ```
 
 In addition, I have dedicated some more trivial files in this repo to

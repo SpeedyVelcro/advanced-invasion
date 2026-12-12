@@ -1,4 +1,7 @@
 ### Audio
+- Added UI sound effects. Although there was already a volume slider
+  in the options menu for UI, it previously didn't do anything. Now
+  it controls the volume of the newly-added menu sound effects.
 - Tweaked music fadeout length before first boss (it is now slightly
   shorter).
 

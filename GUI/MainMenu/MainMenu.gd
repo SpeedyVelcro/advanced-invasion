@@ -19,6 +19,7 @@ extends Node
 @export var options_path: NodePath
 @onready var options = get_node(options_path)
 @export var version_number_label: Label
+@export var quit_timer: Timer
 
 const MUSIC_ID = "militia"
 var any_key_grace = false
@@ -166,7 +167,11 @@ func _on_StartGUI_quit():
 		fade_start_menu = true
 		change_state(STATE_PROMPT)
 	else:
-		get_tree().quit()
+		if not quit_timer.is_stopped():
+			return
+		# Allow time for button sound effect to play
+		quit_timer.timeout.connect(func (): get_tree().quit(), ConnectFlags.CONNECT_ONE_SHOT)
+		quit_timer.start(0.1)
 
 func _on_Credits_back():
 	change_state(STATE_START)

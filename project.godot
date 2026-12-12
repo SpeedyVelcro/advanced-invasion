@@ -22,6 +22,10 @@ config/icon="res://icon-1024.png"
 config/macos_native_icon="res://icon.icns"
 config/windows_native_icon="res://icon.ico"
 
+[audio]
+
+buses/gui_theme_bus=&"UI"
+
 [autoload]
 
 OptionsConfigProvider="*uid://crsy5td2cnkvc"

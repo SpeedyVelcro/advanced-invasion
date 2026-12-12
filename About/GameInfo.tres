@@ -230,9 +230,33 @@ CC0 1.0 (creativecommons.org/publicdomain/zero/1.0)
 Modified by SpeedyVelcro (cropped)"
 metadata/_custom_type_script = "uid://bjgnxatvg3ldr"
 
+[sub_resource type="Resource" id="Resource_hulqq"]
+script = ExtResource("4_w3b1a")
+title = "Bicycle Sounds 9.wav"
+description = "\"Bicycle Sounds 9.wav\" (freesound.org/s/608032)
+By Department64 (department64.com)
+CC BY 4.0 (creativecommons.org/licenses/by/4.0)"
+metadata/_custom_type_script = "uid://bjgnxatvg3ldr"
+
+[sub_resource type="Resource" id="Resource_tw7jt"]
+script = ExtResource("4_w3b1a")
+title = "Button click.wav"
+description = "\"Button click.wav\" (freesound.org/s/257357)
+By brnck (freesound.org/people/brnck)
+CC0 1.0 (creativecommons.org/publicdomain/zero/1.0)"
+metadata/_custom_type_script = "uid://bjgnxatvg3ldr"
+
+[sub_resource type="Resource" id="Resource_njv5a"]
+script = ExtResource("4_w3b1a")
+title = "Little thing"
+description = "\"Little thing\" (freesound.org/s/185828)
+By LloydEvans09 (freesound.org/people/LloydEvans09)
+CC0 1.0 (creativecommons.org/publicdomain/zero/1.0)"
+metadata/_custom_type_script = "uid://bjgnxatvg3ldr"
+
 [sub_resource type="Resource" id="Resource_ofs8c"]
 script = ExtResource("1_gvi5b")
-entries = Array[ExtResource("3_58d4w")]([SubResource("Resource_ta2p3"), SubResource("Resource_6coi1"), SubResource("Resource_n4y2n"), SubResource("Resource_4tpc5"), SubResource("Resource_bynhv"), SubResource("Resource_kcaka"), SubResource("Resource_08m04"), SubResource("Resource_ouesk"), SubResource("Resource_wphf0"), SubResource("Resource_0ssle"), SubResource("Resource_ymrlx"), SubResource("Resource_3qbhe"), SubResource("Resource_xha78"), SubResource("Resource_ye328"), SubResource("Resource_sjh0f"), SubResource("Resource_cpx1t"), SubResource("Resource_go6pb"), SubResource("Resource_om2rl"), SubResource("Resource_8blry"), SubResource("Resource_h1nj3"), SubResource("Resource_7pxv3"), SubResource("Resource_2kkm8"), SubResource("Resource_1jmgv"), SubResource("Resource_l4uvm"), SubResource("Resource_lvro7"), SubResource("Resource_sicfn")])
+entries = Array[ExtResource("3_58d4w")]([SubResource("Resource_ta2p3"), SubResource("Resource_6coi1"), SubResource("Resource_n4y2n"), SubResource("Resource_4tpc5"), SubResource("Resource_bynhv"), SubResource("Resource_kcaka"), SubResource("Resource_08m04"), SubResource("Resource_ouesk"), SubResource("Resource_wphf0"), SubResource("Resource_0ssle"), SubResource("Resource_ymrlx"), SubResource("Resource_3qbhe"), SubResource("Resource_xha78"), SubResource("Resource_ye328"), SubResource("Resource_sjh0f"), SubResource("Resource_cpx1t"), SubResource("Resource_go6pb"), SubResource("Resource_om2rl"), SubResource("Resource_8blry"), SubResource("Resource_h1nj3"), SubResource("Resource_7pxv3"), SubResource("Resource_2kkm8"), SubResource("Resource_1jmgv"), SubResource("Resource_l4uvm"), SubResource("Resource_lvro7"), SubResource("Resource_sicfn"), SubResource("Resource_hulqq"), SubResource("Resource_tw7jt"), SubResource("Resource_njv5a")])
 metadata/_custom_type_script = "uid://n7jauopw8y1o"
 
 [sub_resource type="Resource" id="Resource_c6sps"]

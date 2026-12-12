@@ -68,7 +68,7 @@ _data = {
 &"pulse": SubResource("2")
 }
 
-[node name="MainMenu" type="Node" unique_id=722674970 node_paths=PackedStringArray("version_number_label")]
+[node name="MainMenu" type="Node" unique_id=722674970 node_paths=PackedStringArray("version_number_label", "quit_timer")]
 script = ExtResource("1")
 start_prompt_path = NodePath("CanvasLayer/SubViewportContainer/UIScalingSubViewport/StartPrompt")
 integration_menu_path = NodePath("CanvasLayer/SubViewportContainer/UIScalingSubViewport/IntegrationMenu")
@@ -80,6 +80,7 @@ credits_path = NodePath("CanvasLayer/SubViewportContainer/UIScalingSubViewport/C
 achievements_path = NodePath("CanvasLayer/SubViewportContainer/UIScalingSubViewport/AchievementsMenu")
 options_path = NodePath("CanvasLayer/SubViewportContainer/UIScalingSubViewport/Options")
 version_number_label = NodePath("CanvasLayer/SubViewportContainer/UIScalingSubViewport/VBoxContainer/VersionNumber")
+quit_timer = NodePath("QuitTimer")
 
 [node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=1152890348]
 
@@ -277,6 +278,9 @@ text = "v1.0.0"
 
 [node name="StartPromptGrace" type="Timer" parent="." unique_id=385250851]
 wait_time = 0.1
+one_shot = true
+
+[node name="QuitTimer" type="Timer" parent="." unique_id=1713325008]
 one_shot = true
 
 [connection signal="timeout" from="CanvasLayer/SubViewportContainer/UIScalingSubViewport/StartPrompt/Timer" to="CanvasLayer/SubViewportContainer/UIScalingSubViewport/StartPrompt" method="_on_Timer_timeout"]

@@ -209,7 +209,7 @@ jobs:
           TARBUILDS=('linux-x86_64' 'linux-x86_32' 'linux-arm64')
           for tarbuild in "${TARBUILDS[@]}"; do
             ./butler push \
-              ${{ env.GAME_SLUG }}-${build}-${{ needs.get-tag.outputs.tag }}.tar.gz \
+              ${{ env.GAME_SLUG }}-${tarbuild}-${{ needs.get-tag.outputs.tag }}.tar.gz \
               ${{ env.ITCH_IO_USER_SLUG }}/${{ env.ITCH_IO_GAME_SLUG }}:${build} \
               --userversion ${{ needs.get-tag.outputs.tag }}
           done
